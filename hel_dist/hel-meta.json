@@ -3,27 +3,27 @@
     "name": "comps-vue3-meme",
     "app_group_name": "comps-vue3-meme",
     "git_repo_url": "",
-    "online_version": "2026.11.22-2",
-    "build_version": "2026.11.22-2",
+    "online_version": "2026.11.23-2",
+    "build_version": "2026.11.23-2",
     "platform": "unpkg",
-    "create_at": "2026-11-22T20:26:46.643Z"
+    "create_at": "2026-11-26T06:44:17.609Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
     "extract_mode": "build",
     "sub_app_name": "comps-vue3-meme",
-    "sub_app_version": "comps-vue3-meme@2026.11.22-2",
-    "version_tag": "2026.11.22-2",
+    "sub_app_version": "comps-vue3-meme@2026.11.23-2",
+    "version_tag": "2026.11.23-2",
     "src_map": {
       "webDirPath": "/comps-vue3-meme/hel_dist",
       "htmlIndexSrc": "/comps-vue3-meme/hel_dist/index.html",
       "extractMode": "all",
       "iframeSrc": "",
       "chunkCssSrcList": [
-        "/comps-vue3-meme/hel_dist/assets/style-DiclKmRs.css"
+        "/comps-vue3-meme/hel_dist/assets/style-DSWvfoBW.css"
       ],
       "chunkJsSrcList": [
-        "/comps-vue3-meme/hel_dist/assets/index-EL8BCAtg.js",
+        "/comps-vue3-meme/hel_dist/assets/index-LSRZr6dx.js",
         "/comps-vue3-meme/hel_dist/assets/preload-helper-Dnvt2tKN.js",
         "/comps-vue3-meme/hel_dist/assets/shared-runtime-BAgOzf46.js",
         "/comps-vue3-meme/hel_dist/assets/vendor-Dgk8SOGf.js"
@@ -46,7 +46,7 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "/comps-vue3-meme/hel_dist/assets/index-EL8BCAtg.js",
+            "src": "/comps-vue3-meme/hel_dist/assets/index-LSRZr6dx.js",
             "type": "module",
             "crossorigin": ""
           }
@@ -82,7 +82,7 @@
           "tag": "link",
           "append": true,
           "attrs": {
-            "href": "/comps-vue3-meme/hel_dist/assets/style-DiclKmRs.css",
+            "href": "/comps-vue3-meme/hel_dist/assets/style-DSWvfoBW.css",
             "rel": "stylesheet",
             "crossorigin": ""
           }
@@ -103,9 +103,6 @@
         "/comps-vue3-meme/hel_dist/assets/05-BmR4UEl_.webp",
         "/comps-vue3-meme/hel_dist/assets/05-CUSGG1Kn.webp",
         "/comps-vue3-meme/hel_dist/assets/bgm(1)-D9bLOx49.mp3",
-        "/comps-vue3-meme/hel_dist/assets/index-EL8BCAtg.js.gz",
-        "/comps-vue3-meme/hel_dist/assets/style-DiclKmRs.css.gz",
-        "/comps-vue3-meme/hel_dist/assets/vendor-Dgk8SOGf.js.gz",
         "/comps-vue3-meme/hel_dist/assets/出场飞行动效_spritesheet_transparent-eXzyYj6a.png",
         "/comps-vue3-meme/hel_dist/assets/怪兽说话-p_G2W_8i.mp3",
         "/comps-vue3-meme/hel_dist/assets/指着文件_spritesheet_transparent-B0hKFsv2.png",
@@ -120,8 +117,8 @@
       "srvModSrcList": [],
       "srvModSrcIndex": ""
     },
-    "html_content": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-vue3-meme · 梗图组件</title>\n    <script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.js\"></script>\n    <script type=\"module\" crossorigin src=\"/comps-vue3-meme/hel_dist/assets/index-EL8BCAtg.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/preload-helper-Dnvt2tKN.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/vendor-Dgk8SOGf.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/shared-runtime-BAgOzf46.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/style-DiclKmRs.css\">\n  </head>\n  <body>\n    <div id=\"comps-vue3-meme-demo\"></div>\n  </body>\n</html>\n",
-    "create_at": "2026-11-22T20:26:46.643Z",
+    "html_content": "<!doctype html>\n<html lang=\"zh-CN\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-vue3-meme · 梗图组件</title>\n    <script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.45/dist/vue.global.js\"></script>\n    <script type=\"module\" crossorigin src=\"/comps-vue3-meme/hel_dist/assets/index-LSRZr6dx.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/preload-helper-Dnvt2tKN.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/vendor-Dgk8SOGf.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/shared-runtime-BAgOzf46.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/comps-vue3-meme/hel_dist/assets/style-DSWvfoBW.css\">\n  </head>\n  <body>\n    <div id=\"comps-vue3-meme-demo\"></div>\n  </body>\n</html>\n",
+    "create_at": "2026-11-26T06:44:17.609Z",
     "desc": "this version meta is created by hel-dev-utils@5.4.3"
   }
 }
